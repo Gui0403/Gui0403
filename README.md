@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=6,11,20,29&text=Pablo%20Guilherme%20Martinez&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=20&descAlignY=58&descAlign=50" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=6,11,20,29&text=Pablo%20Guilherme%20Martinez&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-stack%20Developer%20in%20Training&descSize=20&descAlignY=58&descAlign=50" />
 
 <p align="center">
   <a href="https://github.com/Gui0403">
@@ -6,9 +6,6 @@
   </a>
   <a href="mailto:pabloguilhermemartinez@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://wa.me/5567991733123">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
 </p>
 
@@ -39,17 +36,16 @@
 ```ts
 const pablo: Developer = {
   name: "Pablo Guilherme da Silva Martinez",
-  role: "Full Stack Developer",
-  stack: ["React", "Next.js", "Node.js", "TypeScript", "PHP", "Laravel", "Python"],
+  role: "Full-stack Developer in Training",
+  stack: ["Python", "FastAPI", "TypeScript", "Next.js", "NestJS", "Laravel", "PostgreSQL"],
   learning: ["Software Architecture", "Scalable Systems", "Cloud Infrastructure"],
   passions: ["Clean Code", "Problem Solving", "Building Real Products"],
   motto: "Turning ideas into scalable, elegant solutions."
 };
 ```
 
-> I'm a **Full Stack Developer** passionate about crafting modern web applications that solve real-world problems.
-> I specialize in building scalable, high-performance systems with clean architecture,
-> and I'm always exploring new technologies to grow as a software engineer.
+> I'm a **full-stack developer in training** building modern web applications to learn software architecture, APIs and product development.
+> My current focus is **SUS Connect**, a learning project for a unified health record system.
 
 <br>
 
@@ -171,83 +167,27 @@ const pablo: Developer = {
 <table>
   <tr>
     <td width="50%">
-      <h3 align="center">🛒 Sistema Loja</h3>
-      <p align="center">
-        <a href="https://github.com/Gui0403/SistemaLoja">
-          <img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-        <a href="http://sistema-loja-gold.vercel.app">
-          <img src="https://img.shields.io/badge/LIVE_DEMO-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-        </a>
-      </p>
-      <p align="center">Complete store management system with modern UI, focused on organization, usability and scalability.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-      </p>
+      <h3 align="center">🏥 SUS Connect</h3>
+      <p align="center"><a href="https://github.com/Gui0403/Project_SUS_Connect-BUILD-TO-LEARN"><img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github&logoColor=white" /></a></p>
+      <p align="center">Learning project for a unified health record system with authentication, role-based access and audit logs.</p>
+      <p align="center"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /></p>
     </td>
     <td width="50%">
       <h3 align="center">🍔 Hamburgueria</h3>
-      <p align="center">
-        <a href="https://github.com/Gui0403/Hamburgueria">
-          <img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-        <a href="https://hamburgueria-two-flax.vercel.app/">
-          <img src="https://img.shields.io/badge/LIVE_DEMO-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-        </a>
-      </p>
-      <p align="center">Modern burger shop interface with responsive design and smooth UX. Evolving into a full stack application.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🧩 MVC PHP</h3>
-      <p align="center">
-        <a href="https://github.com/Gui0403/MVC-PHP">
-          <img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-      <p align="center">Study project applying the MVC architecture pattern with pure PHP, covering routing and backend fundamentals.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-        <img src="https://img.shields.io/badge/MVC-FF6F00?style=flat-square" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🎬 Movie Catalog</h3>
-      <p align="center">
-        <a href="https://github.com/Gui0403/CatalogoFilmes-inicial">
-          <img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-      <p align="center">Movie catalog being redesigned into a full Laravel application with authentication, API integration and enhanced UI.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-      </p>
+      <p align="center"><a href="https://github.com/Gui0403/Hamburgueria"><img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github&logoColor=white" /></a> <a href="https://hamburgueria-client.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a></p>
+      <p align="center">Burger restaurant SaaS with Laravel API, React admin panel and customer storefront.</p>
+      <p align="center"><img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /></p>
     </td>
   </tr>
   <tr>
     <td width="50%" colspan="2">
-      <h3 align="center">🤖 Ivisitor Version Python</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/PRIVATE_REPO-🔒-red?style=for-the-badge" />
-      </p>
-      <p align="center">Private project focused on automation and intelligent Python-based solutions for real-world workflows.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Automation-4CAF50?style=flat-square" />
-      </p>
+      <h3 align="center">🛒 SistemaLoja</h3>
+      <p align="center"><a href="https://github.com/Gui0403/SistemaLoja"><img src="https://img.shields.io/badge/CODE-181717?style=for-the-badge&logo=github&logoColor=white" /></a> <a href="https://sistema-loja-gold.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a></p>
+      <p align="center">Store management system with Next.js frontend, NestJS API, PostgreSQL and Prisma.</p>
+      <p align="center"><img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" /> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" /></p>
     </td>
   </tr>
 </table>
-
 </details>
 
 ---
@@ -266,17 +206,16 @@ const pablo: Developer = {
 ```ts
 const pablo: Desenvolvedor = {
   nome: "Pablo Guilherme da Silva Martinez",
-  cargo: "Desenvolvedor Full Stack",
-  stack: ["React", "Next.js", "Node.js", "TypeScript", "PHP", "Laravel", "Python"],
+  cargo: "Desenvolvedor Full Stack em Formação",
+  stack: ["Python", "FastAPI", "TypeScript", "Next.js", "NestJS", "Laravel", "PostgreSQL"],
   estudando: ["Arquitetura de Software", "Sistemas Escaláveis", "Infraestrutura Cloud"],
   paixoes: ["Código Limpo", "Resolução de Problemas", "Construir Produtos Reais"],
   lema: "Transformando ideias em soluções escaláveis e elegantes."
 };
 ```
 
-> Sou um **Desenvolvedor Full Stack** apaixonado por criar aplicações web modernas que resolvem problemas reais.
-> Especializado em construir sistemas escaláveis e de alta performance com arquitetura limpa,
-> estou sempre explorando novas tecnologias para evoluir como engenheiro de software.
+> Sou um **desenvolvedor full stack em formação**, construindo aplicações web modernas para aprender arquitetura de software, APIs e desenvolvimento de produtos.
+> Meu foco atual é o **SUS Connect**, projeto de aprendizado de prontuário único.
 
 <br>
 
@@ -398,83 +337,27 @@ const pablo: Desenvolvedor = {
 <table>
   <tr>
     <td width="50%">
-      <h3 align="center">🛒 Sistema Loja</h3>
-      <p align="center">
-        <a href="https://github.com/Gui0403/SistemaLoja">
-          <img src="https://img.shields.io/badge/CÓDIGO-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-        <a href="http://sistema-loja-gold.vercel.app">
-          <img src="https://img.shields.io/badge/DEMO_AO_VIVO-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-        </a>
-      </p>
-      <p align="center">Sistema completo de gerenciamento de loja com UI moderna, focado em organização, usabilidade e escalabilidade.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-      </p>
+      <h3 align="center">🏥 SUS Connect</h3>
+      <p align="center"><a href="https://github.com/Gui0403/Project_SUS_Connect-BUILD-TO-LEARN"><img src="https://img.shields.io/badge/CÓDIGO-181717?style=for-the-badge&logo=github&logoColor=white" /></a></p>
+      <p align="center">Projeto de aprendizado de prontuário único com autenticação, controle de acesso por papéis e auditoria.</p>
+      <p align="center"><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /></p>
     </td>
     <td width="50%">
       <h3 align="center">🍔 Hamburgueria</h3>
-      <p align="center">
-        <a href="https://github.com/Gui0403/Hamburgueria">
-          <img src="https://img.shields.io/badge/CÓDIGO-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-        <a href="https://hamburgueria-two-flax.vercel.app/">
-          <img src="https://img.shields.io/badge/DEMO_AO_VIVO-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-        </a>
-      </p>
-      <p align="center">Interface moderna de hamburgueria com design responsivo e UX fluida. Evoluindo para aplicação full stack.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center">🧩 MVC PHP</h3>
-      <p align="center">
-        <a href="https://github.com/Gui0403/MVC-PHP">
-          <img src="https://img.shields.io/badge/CÓDIGO-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-      <p align="center">Projeto de estudo aplicando o padrão de arquitetura MVC com PHP puro, cobrindo rotas e fundamentos de backend.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-        <img src="https://img.shields.io/badge/MVC-FF6F00?style=flat-square" />
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🎬 Catálogo de Filmes</h3>
-      <p align="center">
-        <a href="https://github.com/Gui0403/CatalogoFilmes-inicial">
-          <img src="https://img.shields.io/badge/CÓDIGO-181717?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-      <p align="center">Catálogo de filmes sendo redesenhado em uma aplicação Laravel completa com autenticação, integração de API e UI aprimorada.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-      </p>
+      <p align="center"><a href="https://github.com/Gui0403/Hamburgueria"><img src="https://img.shields.io/badge/CÓDIGO-181717?style=for-the-badge&logo=github&logoColor=white" /></a> <a href="https://hamburgueria-client.vercel.app"><img src="https://img.shields.io/badge/DEMO_AO_VIVO-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a></p>
+      <p align="center">SaaS de hamburgueria com API Laravel, painel administrativo e vitrine do cliente em React.</p>
+      <p align="center"><img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /></p>
     </td>
   </tr>
   <tr>
     <td width="50%" colspan="2">
-      <h3 align="center">🤖 Ivisitor Version Python</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/REPO_PRIVADO-🔒-red?style=for-the-badge" />
-      </p>
-      <p align="center">Projeto privado focado em automação e soluções inteligentes baseadas em Python para fluxos de trabalho reais.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Automação-4CAF50?style=flat-square" />
-      </p>
+      <h3 align="center">🛒 SistemaLoja</h3>
+      <p align="center"><a href="https://github.com/Gui0403/SistemaLoja"><img src="https://img.shields.io/badge/CÓDIGO-181717?style=for-the-badge&logo=github&logoColor=white" /></a> <a href="https://sistema-loja-gold.vercel.app"><img src="https://img.shields.io/badge/DEMO_AO_VIVO-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a></p>
+      <p align="center">Sistema de gestão de loja com frontend Next.js, API NestJS, PostgreSQL e Prisma.</p>
+      <p align="center"><img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" /> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" /></p>
     </td>
   </tr>
 </table>
-
 </details>
 
 ---
@@ -512,10 +395,7 @@ const pablo: Desenvolvedor = {
   <a href="mailto:pabloguilhermemartinez@gmail.com">
     <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://wa.me/5567991733123">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
-  </a>
-  <a href="http://sistema-loja-gold.vercel.app">
+  <a href="https://sistema-loja-gold.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </p>
